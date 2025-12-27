@@ -2,6 +2,8 @@
 
 A complete, full-stack maintenance management system for tracking equipment, maintenance teams, and maintenance requests with role-based access control.
 
+## Demo video -  https://drive.google.com/file/d/1QaLoPHbtbqGaPGvFb_2_8CzD2pwMsCqF/view?usp=sharing
+
 ## 🚀 Features
 
 ### Core Functionality
@@ -303,3 +305,4 @@ For issues or questions, please check the code comments or create an issue in th
 ---
 
 **Built with ❤️ using React, Node.js, and PostgreSQL**
+
