@@ -1,0 +1,23 @@
+.request-form-page {
+    padding: var(--space-xl) 0;
+}
+
+.auto-filled-field {
+    padding: var(--space-md);
+    background: var(--bg-elevated);
+    border: 1px solid var(--primary-500);
+    border-radius: var(--radius-md);
+    color: var(--primary-400);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.form-help {
+    display: block;
+    margin-top: var(--space-xs);
+    font-size: var(--font-size-xs);
+    color: var(--text-tertiary);
+    font-style: italic;
+}
